@@ -1,3 +1,14 @@
+### My requirements (only some key packages)
+```txt
+numpy                    1.21.6
+torch                    1.7.1+cu101
+x-transformers           0.15.0
+transformers             4.23.1
+tokenizers               0.13.3
+timm                     0.5.4
+einops                   0.6.0
+```
+
 ### Convert `image_resizer.pth`
 Insert the convert code in the [location](https://github.com/lukas-blecher/LaTeX-OCR/blob/main/pix2tex/cli.py#L123C101-L123C101) of Latex-OCR:
 ```python
